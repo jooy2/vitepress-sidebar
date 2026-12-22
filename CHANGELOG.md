@@ -1,5 +1,7 @@
 # Changelog
 
+## vNext (2026--)
+
 ## 1.41.1 (2026-12-22)
 
 - Upgrade `glob` from 13 to 15, which no longer depends on the versions of `glob` and `minimatch` affected by GHSA-qxr8-q827-836c and GHSA-g3hv-75wg-m249. `excludeByGlobPattern` also handles two patterns it got wrong before: `./` no longer stops the build with `empty pattern list`, and escaped braces such as `\{x,y\}` now exclude the folder of that name. (#236)
