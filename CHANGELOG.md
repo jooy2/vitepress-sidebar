@@ -1,5 +1,9 @@
 # Changelog
 
+## vNext (2026--)
+
+- Upgrade `glob` from 13 to 15, which no longer depends on the versions of `glob` and `minimatch` affected by GHSA-qxr8-q827-836c and GHSA-g3hv-75wg-m249. `excludeByGlobPattern` also handles two patterns it got wrong before: `./` no longer stops the build with `empty pattern list`, and escaped braces such as `\{x,y\}` now exclude the folder of that name. (#236)
+
 ## 1.41.0 (2026-10-26)
 
 - Add `removePrefixFromLink` option, which removes the prefix from the links of the sidebar the way `removePrefixAfterOrdering` removes it from the titles. `1.guide/2.setup.md` is linked as `/guide/setup` once the items have been ordered by the prefix, and `prefixSeparator` decides where the prefix ends. `withSidebar` also adds the `rewrites` that serve every page below the scanned folder at that path, after the `rewrites` of the VitePress configuration when they are a function; `rewrites` written as an object cannot be combined with it and are reported. `generateSidebar` cannot add them, so the rewrite has to be written by hand there. A `$folder.link` is used as written, and two pages of the sidebar that end up at the same path are reported with a warning. (#222)
