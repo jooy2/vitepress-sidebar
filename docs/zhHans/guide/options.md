@@ -626,13 +626,17 @@ export default {
 
 生成的页面按 VitePress 交付的顺序显示,在 VitePress 1 中是`paths`文件返回的顺序,在 VitePress 2 中是路径顺序。如果需要特定顺序,请使用排序选项,例如配合 [`sortMenusByFrontmatterOrder`](#sortmenusbyfrontmatterorder) 的`order`参数。
 
-::: tip一个模板生成的页面共享同一个文件,因此从该文件读取的内容(例如`useTitleFromFrontmatter`或`sortMenusByFrontmatterOrder`)对所有页面都相同。要为生成的页面指定各自的值,请将其放入参数中:
+::: tip
+
+一个模板生成的页面共享同一个文件,因此从该文件读取的内容(例如`useTitleFromFrontmatter`或`sortMenusByFrontmatterOrder`)对所有页面都相同。要为生成的页面指定各自的值,请将其放入参数中:
 
 - 标题:使用 [`dynamicRouteTitleParam`](#dynamicroutetitleparam) 指定的名称
 - `order`:由 [`sortMenusByFrontmatterOrder`](#sortmenusbyfrontmatterorder) 使用
 - `date`:由 [`sortMenusByFrontmatterDate`](#sortmenusbyfrontmatterdate) 使用
 
-模板中写成 <span v-pre>`{{ $params.pkg }}`</span> 的标题也会被替换,因此`useTitleFromFileHeading`和`useTitleFromFrontmatter`可以根据参数为每个页面命名。:::
+模板中写成 <span v-pre>`{{ $params.pkg }}`</span> 的标题也会被替换,因此`useTitleFromFileHeading`和`useTitleFromFrontmatter`可以根据参数为每个页面命名。
+
+:::
 
 要排除生成的页面,请使用 [`excludeByGlobPattern`](#excludebyglobpattern) 排除它们所属的模板。
 

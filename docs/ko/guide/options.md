@@ -626,13 +626,17 @@ export default {
 
 생성된 페이지는 VitePress가 넘겨주는 순서를 따르며, VitePress 1은 `paths` 파일이 반환한 순서, VitePress 2는 경로 순서입니다. 특정 순서가 필요하다면 `order` 매개변수와 [`sortMenusByFrontmatterOrder`](#sortmenusbyfrontmatterorder)처럼 정렬 옵션을 사용하세요.
 
-::: tip 템플릿이 생성하는 페이지들은 하나의 파일을 공유하므로, `useTitleFromFrontmatter`나 `sortMenusByFrontmatterOrder`처럼 그 파일에서 읽는 값은 모든 페이지에서 동일합니다. 생성된 페이지마다 다른 값을 주려면 매개변수에 지정합니다.
+::: tip
+
+템플릿이 생성하는 페이지들은 하나의 파일을 공유하므로, `useTitleFromFrontmatter`나 `sortMenusByFrontmatterOrder`처럼 그 파일에서 읽는 값은 모든 페이지에서 동일합니다. 생성된 페이지마다 다른 값을 주려면 매개변수에 지정합니다.
 
 - 제목: [`dynamicRouteTitleParam`](#dynamicroutetitleparam)이 지정한 이름
 - `order`: [`sortMenusByFrontmatterOrder`](#sortmenusbyfrontmatterorder)에서 사용
 - `date`: [`sortMenusByFrontmatterDate`](#sortmenusbyfrontmatterdate)에서 사용
 
-템플릿에 <span v-pre>`{{ $params.pkg }}`</span> 형태로 작성한 제목도 치환되므로, `useTitleFromFileHeading`과 `useTitleFromFrontmatter`로 각 페이지를 매개변수 값에 따라 명명할 수 있습니다. :::
+템플릿에 <span v-pre>`{{ $params.pkg }}`</span> 형태로 작성한 제목도 치환되므로, `useTitleFromFileHeading`과 `useTitleFromFrontmatter`로 각 페이지를 매개변수 값에 따라 명명할 수 있습니다.
+
+:::
 
 생성된 페이지를 제외하려면 [`excludeByGlobPattern`](#excludebyglobpattern)으로 해당 템플릿을 제외합니다.
 

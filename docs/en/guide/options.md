@@ -626,14 +626,16 @@ The routes are resolved by running the `paths` file, exactly as VitePress does, 
 
 The generated pages appear in the order VitePress hands them over, which is the order the `paths` file returned on VitePress 1 and the order of their paths on VitePress 2. Use a sorting option when a particular order matters, such as an `order` parameter together with [`sortMenusByFrontmatterOrder`](#sortmenusbyfrontmatterorder).
 
-::: tip 
+::: tip
+
 The pages a template generates share one file, so anything read from that file, such as `useTitleFromFrontmatter` or `sortMenusByFrontmatterOrder`, is the same for all of them. To give a generated page a value of its own, put it in its parameters:
 
 - a title, under the name [`dynamicRouteTitleParam`](#dynamicroutetitleparam) sets
 - `order`, used by [`sortMenusByFrontmatterOrder`](#sortmenusbyfrontmatterorder)
 - `date`, used by [`sortMenusByFrontmatterDate`](#sortmenusbyfrontmatterdate)
 
-A title written in the template as <span v-pre>`{{ $params.pkg }}`</span> is also resolved, so `useTitleFromFileHeading` and `useTitleFromFrontmatter` can name each page after its parameters. 
+A title written in the template as <span v-pre>`{{ $params.pkg }}`</span> is also resolved, so `useTitleFromFileHeading` and `useTitleFromFrontmatter` can name each page after its parameters.
+
 :::
 
 To exclude the generated pages, exclude the template they come from with [`excludeByGlobPattern`](#excludebyglobpattern).
