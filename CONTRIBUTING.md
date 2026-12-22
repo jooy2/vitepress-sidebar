@@ -69,6 +69,27 @@ When creating a pull request, keep the following in mind:
 
 Typically, a project maintainer will review and test your code before merging it into the project. This process can take some time, and they may ask you for further edits or clarifications in the comments.
 
+## Use of AI
+
+Parts of the code, tests, and documentation of this project are written with the help of AI tools. The maintainer reviews every change before it is released.
+
+You may use AI tools for your contribution as well. Whatever tool you use, you are the author of what you submit, so please follow these rules.
+
+### Code
+
+- Review and test the change yourself before you open a pull request. You should be able to explain every part of it.
+- Keep a pull request to one purpose, and leave out unrelated fixes and refactoring. Open an issue first if the change is large or adds a feature.
+- Submit only what you have the right to publish under the MIT license of this project. Rewriting someone else's code with AI does not make it yours.
+- If AI wrote a substantial part of the change, say so in the pull request description, together with how you checked it.
+
+### Issues, descriptions, and comments
+
+- Write briefly and in your own words. You may use AI to translate into English or to correct grammar.
+- Reproduce a bug or a security problem yourself before you report it, even if an AI tool found it.
+- Answer review comments yourself.
+
+Apart from the bots the maintainer has set up, issues and pull requests created automatically without a person checking them are not accepted. A contribution that does not follow these rules may be closed without a detailed review.
+
 ## Releasing
 
 This section is for the maintainers. A release is published by the [`release`](.github/workflows/release.yml) workflow, never from a local machine, so that every version on npm carries a provenance statement that ties it to its commit.

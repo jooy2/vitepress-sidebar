@@ -11,6 +11,7 @@ You should familiarize yourself with the files `README.md`, `CONTRIBUTING.md`, a
 - If an issue has been created for this, add `(fixes #{ISSUE_NUMBER})` to the end of the commit description. In `{ISSUE_NUMBER}`, please include the relevant issue number.
 - If you need to update or add to the article, please update the relevant content. If a multilingual article exists, you should update all relevant content in your own language, except for translations.
 - Add or update test code if it exists and is needed. Also, verify that the tests pass.
+- If you used AI tools, review the result yourself and make sure you can explain every change. If AI wrote a substantial part of it, say so below. See [Use of AI](https://github.com/jooy2/vitepress-sidebar/blob/main/CONTRIBUTING.md#use-of-ai).
 - If this PR is not yet complete, keep the PR in draft status. If it's no longer valid, close the PR with an explanation.
 
 <!--
